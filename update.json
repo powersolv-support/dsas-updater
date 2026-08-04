@@ -1,5 +1,5 @@
 {
   "version": "5.1.0.0",
   "installerUrl": "https://github.com/powersolv-support/dsas-updater/releases/download/suite/DSAS.Suite.Patch.exe",
-  "changelog": "What's new?\nVersion 5.1.0.0 (January 15, 2027)\n--------------------------------------------------\n- For testing purposes only."
+  "changelog": "What's new?\nVersion 5.1.0.0 (January 15, 2027)\n--------------------------------------------------\n- Improved the overall functionality of the software.\n- Resolved user directory issues."
 }
